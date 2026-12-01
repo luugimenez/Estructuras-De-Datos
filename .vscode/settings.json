@@ -1,5 +1,6 @@
 {
     "java.project.sourcePaths": [
         "Src"
-    ]
+    ],
+    "java.dependency.packagePresentation": "hierarchical"
 }
